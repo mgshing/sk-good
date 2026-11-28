@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.DS_Store
+Thumbs.db
+
+# 業務數據：不要提交任何出庫表或匯出檔
+/*.xlsx
+/*.xls
+/*.csv
+
+# 測試暫存
+tmp-*.xlsx
+tmp-*.png
+.e2e-*/
+
+# Wrangler 本機快取（登入憑證不應提交）
+.wrangler/
+
+# 內部工作紀錄
+session1.md
